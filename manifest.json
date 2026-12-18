@@ -1,0 +1,34 @@
+{
+  "manifest_version": "0.3",
+  "name": "motsell-vps-catalog",
+  "display_name": "MOTSELL VPS Catalog",
+  "version": "0.1.0",
+  "description": "Find MOTSELL VPS plans by resource requirements and rental term, using the public catalog.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/motsell/vps-catalog-mcp"
+  },
+  "author": {
+    "name": "MOTSELL Engineering",
+    "url": "https://motsell.com"
+  },
+  "server": {
+    "type": "binary",
+    "entry_point": "server/motsell-vps-catalog",
+    "mcp_config": {
+      "command": "${__dirname}/server/motsell-vps-catalog",
+      "args": [],
+      "env": {}
+    }
+  },
+  "tools": [
+    {
+      "name": "find_vps_plans",
+      "description": "Find matching VPS plans and total catalog prices in USD cents. Returns a source link and plan link; does not order or check capacity."
+    }
+  ],
+  "compatibility": {
+    "platforms": ["darwin"]
+  }
+}

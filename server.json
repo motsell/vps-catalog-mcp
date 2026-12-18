@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.motsell/vps-catalog",
+  "title": "MOTSELL VPS Catalog",
+  "description": "Find MOTSELL VPS plans by resources and term using the public catalog.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/motsell/vps-catalog-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/motsell/vps-catalog-mcp/releases/download/v0.1.0/motsell-vps-catalog.mcpb",
+      "fileSha256": "3d3b4f6149fb81245a038d2c56f818d3df09e051393b83ca4bc4e3db0ac95e44",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

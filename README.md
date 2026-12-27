@@ -1,5 +1,7 @@
 # MOTSELL VPS catalog for MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-motsell-vps-catalog-mcp-7d5e11f6/badge.svg)](https://www.tensorblock.co/mcp/servers/github-motsell-vps-catalog-mcp-7d5e11f6)
+
 [Русский](#русский)
 
 Ask an MCP client which MOTSELL VPS fits a project's minimum CPU, RAM and disk requirements, and what the selected rental term costs. The tool reads the [public catalog](https://motsell.com/catalog.json); no API key or MOTSELL account is needed.
